@@ -17,7 +17,7 @@ namespace MorePathUnits
         /// <summary>
         /// Gets the mod's base display name (name only).
         /// </summary>
-        public override string BaseName => "More PathUnits";
+        public override string BaseName => "More PathUnits 4x";
 
         /// <summary>
         /// Gets the mod's unique Harmony identfier.
