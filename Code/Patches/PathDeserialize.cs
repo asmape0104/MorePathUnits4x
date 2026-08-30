@@ -25,8 +25,8 @@ namespace MorePathUnits
         internal const int NewUnitCount = ExtraUnitCount + OriginalUnitCount;
 
         // Private constants.
-        private const int OriginalUnitCount = 262144;
-        private const int ExtraUnitCount = OriginalUnitCount;
+        private const int OriginalUnitCount = 262144 * 3;
+        private const int ExtraUnitCount = 262144;
 
         // Status flag - are we loading an expanded PathUnit array?
         private static bool s_loadingExpanded = false;
@@ -114,6 +114,7 @@ namespace MorePathUnits
                 if (!s_loadingExpanded)
                 {
                     Array.Clear(expandedArray.m_buffer, 0, expandedArray.m_buffer.Length);
+                    Logging.Message("Array cleared!");
                 }
 
                 // Set expanded array (using Singleton, not immediate instance; otherwise can end up with wrong instance if e.g. TM:PE custom manager is in effect).

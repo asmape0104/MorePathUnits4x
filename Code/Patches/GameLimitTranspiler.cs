@@ -51,7 +51,7 @@ namespace MorePathUnits
                 instruction = instructionsEnumerator.Current;
 
                 // Is this ldc.i4 262144?
-                if (instruction.opcode == OpCodes.Ldc_I4 && instruction.operand is int thisInt && thisInt == 262144)
+                if (instruction.opcode == OpCodes.Ldc_I4 && instruction.operand is int thisInt && thisInt < PathDeserialize.NewUnitCount)
                 {
                     // Yes - change operand to our new unit count max.
                     instruction.operand = PathDeserialize.NewUnitCount;

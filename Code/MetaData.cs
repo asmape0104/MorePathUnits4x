@@ -15,7 +15,7 @@ namespace MorePathUnits
     internal static class MetaData
     {
         // Metadata key for storing mod override flag in simulation maetadata.
-        private static readonly string MetadataKey = "User/More PathUnits x2";
+        private static readonly string MetadataKey = "User/More PathUnits x4";
 
         /// <summary>
         /// Gets a value indicating whether (true) or not (false) this save was made using using an expanded PathUnit array.
@@ -34,7 +34,7 @@ namespace MorePathUnits
                         // Key found; if it's set to true, then this save has been serialized with More PathUnits.
                         if (isOverridden)
                         {
-                            Logging.Message("deserializing using x2 unit count");
+                            Logging.Message("deserializing using x4 unit count");
                             return true;
                         }
                     }
